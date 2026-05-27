@@ -427,7 +427,7 @@ export function renderRowsHtml(rows) {
           <td class="col-status">
             <div class="status-stack" title="Open report for class, decision, IP, location, and indicators">
               <span class="risk-pill ${levelClass}">${levelLabel}</span>
-              <span class="risk-pill ${decisionClass}">${entry.result.decision}</span>
+              <span class="risk-pill decision-badge ${decisionClass}">${entry.result.decision}</span>
             </div>
           </td>
           <td class="td-action col-action">

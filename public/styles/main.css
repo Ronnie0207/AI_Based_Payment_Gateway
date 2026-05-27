@@ -1126,6 +1126,11 @@ input:focus {
   gap: 6px;
 }
 
+.forensic-table .decision-badge {
+  min-width: 82px;
+  text-align: center;
+}
+
 .forensic-table .col-action {
   width: 8%;
   min-width: 0;
@@ -1814,7 +1819,7 @@ body.fyp-presentation-mode .case-status-badge {
   box-shadow: 0 0 0 1px rgba(88, 166, 255, 0.2);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 768px) {
   .forensic-dash-grid {
     grid-template-columns: 1fr;
   }
@@ -1833,6 +1838,83 @@ body.fyp-presentation-mode .case-status-badge {
   .forensic-nav-btn {
     flex: 1 1 auto;
     min-width: calc(50% - 6px);
+  }
+
+  .forensic-table-scroll {
+    overflow-x: auto;
+    overflow-y: auto;
+    max-width: 100%;
+    max-height: min(70vh, 620px);
+  }
+
+  .forensic-table {
+    min-width: 760px;
+    table-layout: auto;
+    font-size: 11px;
+  }
+
+  .forensic-table thead th.forensic-th,
+  .forensic-table td {
+    padding: 9px 10px;
+    font-size: 10px;
+    line-height: 1.3;
+  }
+
+  .forensic-table .col-checked {
+    width: 150px;
+    min-width: 150px;
+  }
+
+  .forensic-table .col-customer {
+    width: 96px;
+    min-width: 96px;
+    max-width: 120px;
+  }
+
+  .forensic-table .col-pan {
+    width: 118px;
+    min-width: 118px;
+  }
+
+  .forensic-table .col-scheme {
+    width: 64px;
+    min-width: 64px;
+  }
+
+  .forensic-table .col-amount {
+    width: 94px;
+    min-width: 94px;
+  }
+
+  .forensic-table .col-risk {
+    width: 64px;
+    min-width: 64px;
+  }
+
+  .forensic-table .col-status {
+    width: 150px;
+    min-width: 150px;
+  }
+
+  .forensic-table .status-stack {
+    flex-wrap: nowrap;
+    gap: 5px;
+  }
+
+  .forensic-table .decision-badge {
+    width: 78px;
+    min-width: 78px;
+  }
+
+  .forensic-table .col-action {
+    width: 92px;
+    min-width: 92px;
+  }
+
+  .forensic-table .col-action .btn-view-report--table {
+    padding: 6px 7px;
+    font-size: 10px;
+    white-space: normal;
   }
 
   .triple-grid { grid-template-columns: 1fr; }
