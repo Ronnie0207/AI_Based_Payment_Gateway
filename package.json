@@ -1,0 +1,13 @@
+{
+  "name": "ai-based-payment-gateway",
+  "version": "1.0.0",
+  "description": "Payment gateway demo with RM 10,000 fraud checks",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
